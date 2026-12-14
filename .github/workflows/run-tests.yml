@@ -67,7 +67,7 @@ jobs:
           composer update --${{ matrix.stability }} --prefer-dist --no-interaction
 
       - name: Execute tests
-        run: vendor/bin/pest
+        run: vendor/bin/pest --no-coverage
         env:
           DB_CONNECTION: mysql
           DB_USERNAME: root
@@ -128,7 +128,7 @@ jobs:
 #          composer require "laravel/framework:${{ matrix.laravel }}" "orchestra/testbench:${{ matrix.testbench }}" "nunomaduro/collision:${{ matrix.collision }}" --no-interaction --no-update --dev
 #          composer update --${{ matrix.stability }} --prefer-dist --no-interaction
 #      - name: Execute tests
-#        run: vendor/bin/pest
+#        run: vendor/bin/pest --no-coverage
 #        env:
 #          DB_CONNECTION: pgsql
 #          DB_PASSWORD: password
