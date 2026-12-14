@@ -2,6 +2,13 @@
 
 All notable changes to `pulse-database-table-info` will be documented in this file.
 
+## Unreleased - 2026-12-14
+
+- CI: Laravel 10 and 11 are no longer tested. Composer refuses every release of them because of security advisories, so the test matrix could not install. Tests now run on PHP 8.3 and 8.4 against Laravel 12 and 13.
+- CI: all GitHub Actions are pinned to a full commit SHA, which the repository now requires. Before this every workflow failed at startup.
+- Dependabot groups its updates per ecosystem into one pull request.
+- Development dependencies moved to Pest 3/4, Larastan 3 and Testbench 10/11.
+
 ## 1.7.2 - 2025-04-22
 
 Feature: Based on the PR #14 from @adriaanzon I added the precision of the table size to the config file so you can modify that to fit your needs in your projects
