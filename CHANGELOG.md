@@ -2,6 +2,10 @@
 
 All notable changes to `pulse-database-table-info` will be documented in this file.
 
+## 1.8.0 - 2026-12-14
+
+Vereist nu PHP 8.2 of hoger. Getest tegen Laravel 12 en 13 (PHP 8.3/8.4); Laravel 10 en 11 vallen uit de testmatrix. Dev-tooling bijgewerkt naar Pest 3/4 en Larastan 3.
+
 ## Unreleased - 2026-12-14
 
 - CI: Laravel 10 and 11 are no longer tested. Composer refuses every release of them because of security advisories, so the test matrix could not install. Tests now run on PHP 8.3 and 8.4 against Laravel 12 and 13.
@@ -19,7 +23,7 @@ Fix: Result size being null (reported by @dmitry-buzzwoo)
 
 ## 1.7.0 - 2024-06-20
 
-- Using full \Illuminate\Support\Number namespace in blade template (suggested by @sunmingyang)
+- Using full \\Illuminate\\Support\\Number namespace in blade template (suggested by @sunmingyang)
 - Upgraded pulse version to ^1.1
 - Added tests
 
